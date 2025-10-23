@@ -1,25 +1,52 @@
-.dm-mono-light {
+:root {
+    --color-fnt-1: #ececec;
+    --color-fnt-2: #9fd3c7;
+    --color-fnt-3: #a4a7b9;
+    --color-brd-1: #385170;
+    --color-brd-2: #8b4a4a;
+    --color-bg-1: #222222;
+    --color-bg-2: #142d4c;
+    --color-bg-3: #10243c;
+}
+
+/*.dm-mono-light {
   font-family: "DM Mono", monospace;
   font-weight: 300;
   font-style: normal;
-}
+}*/
 
 body {
-    background-color: #333333;
+    background-color: var(--color-bg-1);
 }
 
+th {
+    color: var(--color-fnt-2);
 
-table, tr, th, td {
-    margin: auto;
-    
-    border: 2px solid  #ac86cd;
+    text-align: center;
+    font-family: "DM Mono", monospace;
+    font-weight: 800;
+    font-style: normal;
+    letter-spacing: 3px;
+
+    border: 2px solid var(--color-brd-1);
     border-collapse: collapse;
     padding: 5px;
-    color: #f5f5f5;
+    
+}
+
+table, tr, td {
+    margin: auto;
+    
+    border: 2px solid var(--color-brd-1);
+    border-collapse: collapse;
+    padding: 5px;
     
     font-family: "DM Mono", monospace;
     font-weight: 200;
     font-style: normal;
+    color: var(--color-fnt-1);
+
+    background-color: var(--color-bg-3);
 }
 
 ul {
@@ -31,18 +58,19 @@ ul {
 
 h1 {
     margin: 0px;
-    margin-bottom: 10px;
+    margin-bottom: 0px;
+    padding-bottom: 20px;
     
     font-size: 20px;
-    color: #A5A5A5;
+    color: var(--color-fnt-3);
     letter-spacing: 10px;
     font-family: "Montserrat", sans-serif;
     font-optical-sizing: auto;
     font-weight: 1000;
     font-style: normal;
-    
-    
-    
+
+    /*boarder*/
+    border-bottom: 2px solid var(--color-brd-1);
 }
 
 .container{
@@ -51,18 +79,14 @@ h1 {
     grid-template-rows: auto auto auto;
     padding: 3px;
     max-width: 100%;
-    border: 2px solid #808080;
+    border: 2px solid var(--color-brd-1);
     border-radius: 7px;
+    background-color: var(--color-bg-2);
 }
 
 .container div {
     padding: 10px;
     text-align: center;
-}
-
-#SLBoxId {
-    border-top: 2px solid #808080;
-
 }
 
 .headerBox {
