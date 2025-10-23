@@ -1,0 +1,2955 @@
+{
+    "systemMessages": [],
+    "journeys": [
+        {
+            "tripDuration": 2520,
+            "tripRtDuration": 2520,
+            "rating": 0,
+            "isAdditional": false,
+            "interchanges": 0,
+            "legs": [
+                {
+                    "infos": [
+                        {
+                            "id": "NOPTIS-8666671",
+                            "infoLinks": [
+                                {
+                                    "properties": {
+                                        "infoType": "stopInfo",
+                                        "publisher": "ems.comm.addinfo"
+                                    },
+                                    "title": "Stockholm Odenplan: Hissen mellan södra mellanplan och biljetthallen vid uppgången mot Odenplan är avstängd på grund av underhållsarbete.",
+                                    "url": "http://nohost"
+                                }
+                            ],
+                            "priority": "veryLow",
+                            "type": "stopInfo",
+                            "version": 2
+                        }
+                    ],
+                    "duration": 2520,
+                    "origin": {
+                        "isGlobalId": true,
+                        "id": "9025001000006201",
+                        "name": "Hemfosa, Haninge",
+                        "disassembledName": "2",
+                        "type": "platform",
+                        "coord": [
+                            59.068901,
+                            17.976564
+                        ],
+                        "niveau": 0,
+                        "parent": {
+                            "isGlobalId": true,
+                            "id": "9021001006201000",
+                            "name": "Hemfosa, Haninge",
+                            "disassembledName": "Hemfosa",
+                            "type": "stop",
+                            "parent": {
+                                "id": "placeID:33001036:1",
+                                "name": "Haninge",
+                                "type": "locality"
+                            },
+                            "properties": {
+                                "stopId": "18006201"
+                            },
+                            "coord": [
+                                59.068897,
+                                17.976546
+                            ],
+                            "niveau": 0
+                        },
+                        "productClasses": [
+                            0
+                        ],
+                        "departureTimeBaseTimetable": "2025-10-21T15:08:00Z",
+                        "departureTimePlanned": "2025-10-21T15:08:00Z",
+                        "departureTimeEstimated": "2025-10-21T15:08:00Z",
+                        "properties": {
+                            "AREA_NIVEAU_DIVA": "0",
+                            "area": "1",
+                            "platform": "1",
+                            "stoppingPointPlanned": "2",
+                            "platformName": "2"
+                        }
+                    },
+                    "destination": {
+                        "isGlobalId": true,
+                        "id": "9025001000005320",
+                        "name": "Stockholm Odenplan, Stockholm",
+                        "disassembledName": "1",
+                        "type": "platform",
+                        "coord": [
+                            59.343217,
+                            18.045717
+                        ],
+                        "niveau": 0,
+                        "parent": {
+                            "isGlobalId": true,
+                            "id": "9021001005320000",
+                            "name": "Stockholm Odenplan, Stockholm",
+                            "disassembledName": "Stockholm Odenplan",
+                            "type": "stop",
+                            "parent": {
+                                "id": "placeID:33001080:1",
+                                "name": "Stockholm",
+                                "type": "locality"
+                            },
+                            "properties": {
+                                "stopId": "18005320"
+                            },
+                            "coord": [
+                                59.343213,
+                                18.045717
+                            ],
+                            "niveau": 0
+                        },
+                        "productClasses": [
+                            0
+                        ],
+                        "arrivalTimeBaseTimetable": "2025-10-21T15:50:00Z",
+                        "arrivalTimePlanned": "2025-10-21T15:50:00Z",
+                        "arrivalTimeEstimated": "2025-10-21T15:50:00Z",
+                        "properties": {
+                            "AREA_NIVEAU_DIVA": "0",
+                            "area": "1",
+                            "platform": "1",
+                            "stoppingPointPlanned": "1",
+                            "platformName": "1"
+                        }
+                    },
+                    "transportation": {
+                        "id": "tfs:04043:A:R:y01",
+                        "name": "Tåg Pendeltåg 43X",
+                        "number": "Pendeltåg 43X",
+                        "product": {
+                            "id": 1,
+                            "class": 0,
+                            "name": "Tåg",
+                            "iconId": 6
+                        },
+                        "operator": {
+                            "id": "1",
+                            "name": "Storstockholms Lokaltrafik"
+                        },
+                        "destination": {
+                            "id": "18006071",
+                            "name": "Kallhäll",
+                            "type": "stop"
+                        },
+                        "properties": {
+                            "tripCode": 87,
+                            "timetablePeriod": "Current",
+                            "lineDisplay": "LINE",
+                            "globalId": "9011001004300000",
+                            "RealtimeTripId": "9015001004302354",
+                            "shortTrain": false,
+                            "AVMSTripID": "9015001004302354"
+                        },
+                        "isSamtrafik": false,
+                        "disassembledName": "43X"
+                    },
+                    "stopSequence": [
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000006201",
+                            "name": "Hemfosa, Haninge",
+                            "disassembledName": "2",
+                            "type": "platform",
+                            "coord": [
+                                59.068901,
+                                17.976564
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001006201000",
+                                "name": "Hemfosa, Haninge",
+                                "disassembledName": "Hemfosa",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001036:1",
+                                    "name": "Haninge",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18006201"
+                                },
+                                "coord": [
+                                    59.068897,
+                                    17.976546
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "1",
+                                "platform": "1",
+                                "zone": "tfs:31",
+                                "stoppingPointPlanned": "2",
+                                "platformName": "2"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:08:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:08:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000006192",
+                            "name": "Tungelsta, Haninge",
+                            "disassembledName": "1",
+                            "type": "platform",
+                            "coord": [
+                                59.102481,
+                                18.045178
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001006191000",
+                                "name": "Tungelsta, Haninge",
+                                "disassembledName": "Tungelsta",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001036:1",
+                                    "name": "Haninge",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18006191"
+                                },
+                                "coord": [
+                                    59.102499,
+                                    18.045259
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "2",
+                                "platform": "1",
+                                "zone": "tfs:31",
+                                "stoppingPointPlanned": "1",
+                                "platformName": "1"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:12:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:12:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:12:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:12:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000006181",
+                            "name": "Krigslida, Haninge",
+                            "disassembledName": "1",
+                            "type": "platform",
+                            "coord": [
+                                59.109058,
+                                18.065974
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001006181000",
+                                "name": "Krigslida, Haninge",
+                                "disassembledName": "Krigslida",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001036:1",
+                                    "name": "Haninge",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18006181"
+                                },
+                                "coord": [
+                                    59.109077,
+                                    18.065965
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "1",
+                                "platform": "1",
+                                "zone": "tfs:31",
+                                "stoppingPointPlanned": "1",
+                                "platformName": "1"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:14:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:14:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:14:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:14:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000006171",
+                            "name": "Västerhaninge, Haninge",
+                            "disassembledName": "1",
+                            "type": "platform",
+                            "coord": [
+                                59.122933,
+                                18.102895
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001006171000",
+                                "name": "Västerhaninge, Haninge",
+                                "disassembledName": "Västerhaninge",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001036:1",
+                                    "name": "Haninge",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18006171"
+                                },
+                                "coord": [
+                                    59.122928,
+                                    18.102912
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "1",
+                                "platform": "1",
+                                "zone": "tfs:31",
+                                "stoppingPointPlanned": "1",
+                                "platformName": "1"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:18:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:18:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:17:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:17:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000006152",
+                            "name": "Handen, Haninge",
+                            "disassembledName": "2",
+                            "type": "platform",
+                            "coord": [
+                                59.168161,
+                                18.135036
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001006151000",
+                                "name": "Handen, Haninge",
+                                "disassembledName": "Handen",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001036:1",
+                                    "name": "Haninge",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18006151"
+                                },
+                                "coord": [
+                                    59.168193,
+                                    18.135054
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "2",
+                                "platform": "1",
+                                "zone": "tfs:31",
+                                "stoppingPointPlanned": "2",
+                                "platformName": "2"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:23:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:23:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:23:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:23:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000006122",
+                            "name": "Farsta strand, Stockholm",
+                            "disassembledName": "1",
+                            "type": "platform",
+                            "coord": [
+                                59.236656,
+                                18.101969
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001006121000",
+                                "name": "Farsta strand, Stockholm",
+                                "disassembledName": "Farsta strand",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001080:1",
+                                    "name": "Stockholm",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18006121"
+                                },
+                                "coord": [
+                                    59.236656,
+                                    18.101951
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "2",
+                                "platform": "1",
+                                "zone": "tfs:32",
+                                "stoppingPointPlanned": "1",
+                                "platformName": "1"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:31:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:31:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:31:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:31:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000005144",
+                            "name": "Älvsjö, Stockholm",
+                            "disassembledName": "7",
+                            "type": "platform",
+                            "coord": [
+                                59.278585,
+                                18.010422
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001005141000",
+                                "name": "Älvsjö, Stockholm",
+                                "disassembledName": "Älvsjö",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001080:1",
+                                    "name": "Stockholm",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18005141"
+                                },
+                                "coord": [
+                                    59.278548,
+                                    18.010449
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "4",
+                                "platform": "1",
+                                "zone": "tfs:32",
+                                "stoppingPointPlanned": "7",
+                                "platformName": "7"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:37:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:37:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:37:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:37:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000005135",
+                            "name": "Årstaberg, Stockholm",
+                            "disassembledName": "3",
+                            "type": "platform",
+                            "coord": [
+                                59.299345,
+                                18.027571
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001005135000",
+                                "name": "Årstaberg, Stockholm",
+                                "disassembledName": "Årstaberg",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001080:1",
+                                    "name": "Stockholm",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18005135"
+                                },
+                                "coord": [
+                                    59.299684,
+                                    18.028334
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "1",
+                                "platform": "1",
+                                "zone": "tfs:32",
+                                "stoppingPointPlanned": "3",
+                                "platformName": "3"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:40:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:40:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:40:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:40:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000005132",
+                            "name": "Stockholms södra, Stockholm",
+                            "disassembledName": "1",
+                            "type": "platform",
+                            "coord": [
+                                59.313546,
+                                18.061815
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001005131000",
+                                "name": "Stockholms södra, Stockholm",
+                                "disassembledName": "Stockholms södra",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001080:1",
+                                    "name": "Stockholm",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18005131"
+                                },
+                                "coord": [
+                                    59.313578,
+                                    18.061922
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "2",
+                                "platform": "1",
+                                "zone": "tfs:33",
+                                "stoppingPointPlanned": "1",
+                                "platformName": "1"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:43:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:43:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:43:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:43:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000005310",
+                            "name": "Stockholm City, Stockholm",
+                            "disassembledName": "1",
+                            "type": "platform",
+                            "coord": [
+                                59.331141,
+                                18.059398
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001005310000",
+                                "name": "Stockholm City, Stockholm",
+                                "disassembledName": "Stockholm City",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001080:1",
+                                    "name": "Stockholm",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18005310"
+                                },
+                                "coord": [
+                                    59.331141,
+                                    18.059443
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "1",
+                                "platform": "1",
+                                "zone": "tfs:33",
+                                "stoppingPointPlanned": "1",
+                                "platformName": "1"
+                            },
+                            "departureTimePlanned": "2025-10-21T15:48:00Z",
+                            "departureTimeEstimated": "2025-10-21T15:48:00Z",
+                            "arrivalTimePlanned": "2025-10-21T15:46:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:46:00Z"
+                        },
+                        {
+                            "isGlobalId": true,
+                            "id": "9025001000005320",
+                            "name": "Stockholm Odenplan, Stockholm",
+                            "disassembledName": "1",
+                            "type": "platform",
+                            "coord": [
+                                59.343217,
+                                18.045717
+                            ],
+                            "niveau": 0,
+                            "parent": {
+                                "isGlobalId": true,
+                                "id": "9021001005320000",
+                                "name": "Stockholm Odenplan, Stockholm",
+                                "disassembledName": "Stockholm Odenplan",
+                                "type": "stop",
+                                "parent": {
+                                    "id": "placeID:33001080:1",
+                                    "name": "Stockholm",
+                                    "type": "locality"
+                                },
+                                "properties": {
+                                    "stopId": "18005320"
+                                },
+                                "coord": [
+                                    59.343213,
+                                    18.045717
+                                ],
+                                "niveau": 0
+                            },
+                            "productClasses": [
+                                0
+                            ],
+                            "properties": {
+                                "AREA_NIVEAU_DIVA": "0",
+                                "area": "1",
+                                "platform": "1",
+                                "zone": "tfs:33",
+                                "stoppingPointPlanned": "1",
+                                "platformName": "1"
+                            },
+                            "arrivalTimePlanned": "2025-10-21T15:50:00Z",
+                            "arrivalTimeEstimated": "2025-10-21T15:50:00Z"
+                        }
+                    ],
+                    "properties": {
+                        "tripId": "9015001004302354"
+                    },
+                    "coords": [
+                        [
+                            59.068827,
+                            17.976677
+                        ],
+                        [
+                            59.070763,
+                            17.980987
+                        ],
+                        [
+                            59.073681,
+                            17.987447
+                        ],
+                        [
+                            59.0741,
+                            17.988252
+                        ],
+                        [
+                            59.074845,
+                            17.98988
+                        ],
+                        [
+                            59.075561,
+                            17.99138
+                        ],
+                        [
+                            59.075739,
+                            17.991745
+                        ],
+                        [
+                            59.075922,
+                            17.992101
+                        ],
+                        [
+                            59.07611,
+                            17.992448
+                        ],
+                        [
+                            59.076303,
+                            17.992786
+                        ],
+                        [
+                            59.076499,
+                            17.993113
+                        ],
+                        [
+                            59.0767,
+                            17.993431
+                        ],
+                        [
+                            59.076905,
+                            17.993739
+                        ],
+                        [
+                            59.077114,
+                            17.994037
+                        ],
+                        [
+                            59.077872,
+                            17.995017
+                        ],
+                        [
+                            59.078631,
+                            17.995991
+                        ],
+                        [
+                            59.078845,
+                            17.996394
+                        ],
+                        [
+                            59.079282,
+                            17.997314
+                        ],
+                        [
+                            59.079325,
+                            17.997406
+                        ],
+                        [
+                            59.079374,
+                            17.997516
+                        ],
+                        [
+                            59.079579,
+                            17.997995
+                        ],
+                        [
+                            59.079737,
+                            17.998388
+                        ],
+                        [
+                            59.07978,
+                            17.998505
+                        ],
+                        [
+                            59.080019,
+                            17.999186
+                        ],
+                        [
+                            59.080209,
+                            17.999755
+                        ],
+                        [
+                            59.080824,
+                            18.001686
+                        ],
+                        [
+                            59.08231,
+                            18.006307
+                        ],
+                        [
+                            59.082815,
+                            18.007875
+                        ],
+                        [
+                            59.082857,
+                            18.007995
+                        ],
+                        [
+                            59.086864,
+                            18.020519
+                        ],
+                        [
+                            59.086994,
+                            18.020837
+                        ],
+                        [
+                            59.08713,
+                            18.021148
+                        ],
+                        [
+                            59.08727,
+                            18.021451
+                        ],
+                        [
+                            59.087414,
+                            18.021746
+                        ],
+                        [
+                            59.087563,
+                            18.022032
+                        ],
+                        [
+                            59.087716,
+                            18.02231
+                        ],
+                        [
+                            59.087889,
+                            18.022606
+                        ],
+                        [
+                            59.088182,
+                            18.023062
+                        ],
+                        [
+                            59.088343,
+                            18.023301
+                        ],
+                        [
+                            59.08837,
+                            18.023336
+                        ],
+                        [
+                            59.088424,
+                            18.023402
+                        ],
+                        [
+                            59.089349,
+                            18.024498
+                        ],
+                        [
+                            59.089691,
+                            18.024893
+                        ],
+                        [
+                            59.094894,
+                            18.03073
+                        ],
+                        [
+                            59.097613,
+                            18.033763
+                        ],
+                        [
+                            59.098618,
+                            18.034889
+                        ],
+                        [
+                            59.0987,
+                            18.034985
+                        ],
+                        [
+                            59.099331,
+                            18.035767
+                        ],
+                        [
+                            59.099357,
+                            18.035801
+                        ],
+                        [
+                            59.099392,
+                            18.03585
+                        ],
+                        [
+                            59.09944,
+                            18.035932
+                        ],
+                        [
+                            59.099937,
+                            18.036821
+                        ],
+                        [
+                            59.099999,
+                            18.036936
+                        ],
+                        [
+                            59.100401,
+                            18.037797
+                        ],
+                        [
+                            59.100443,
+                            18.037891
+                        ],
+                        [
+                            59.100468,
+                            18.037959
+                        ],
+                        [
+                            59.100787,
+                            18.038949
+                        ],
+                        [
+                            59.100826,
+                            18.039075
+                        ],
+                        [
+                            59.101795,
+                            18.042743
+                        ],
+                        [
+                            59.101837,
+                            18.042888
+                        ],
+                        [
+                            59.102207,
+                            18.044129
+                        ],
+                        [
+                            59.102486,
+                            18.045161
+                        ],
+                        [
+                            59.102822,
+                            18.046406
+                        ],
+                        [
+                            59.103956,
+                            18.050727
+                        ],
+                        [
+                            59.104863,
+                            18.0541
+                        ],
+                        [
+                            59.105291,
+                            18.055664
+                        ],
+                        [
+                            59.105328,
+                            18.055791
+                        ],
+                        [
+                            59.10575,
+                            18.057065
+                        ],
+                        [
+                            59.106187,
+                            18.058255
+                        ],
+                        [
+                            59.109063,
+                            18.065961
+                        ],
+                        [
+                            59.110481,
+                            18.069759
+                        ],
+                        [
+                            59.114766,
+                            18.081164
+                        ],
+                        [
+                            59.118648,
+                            18.091553
+                        ],
+                        [
+                            59.12258,
+                            18.101947
+                        ],
+                        [
+                            59.122827,
+                            18.102586
+                        ],
+                        [
+                            59.122941,
+                            18.10289
+                        ],
+                        [
+                            59.123002,
+                            18.102992
+                        ],
+                        [
+                            59.125462,
+                            18.109884
+                        ],
+                        [
+                            59.127429,
+                            18.114961
+                        ],
+                        [
+                            59.128206,
+                            18.116074
+                        ],
+                        [
+                            59.130037,
+                            18.117908
+                        ],
+                        [
+                            59.132321,
+                            18.12093
+                        ],
+                        [
+                            59.136751,
+                            18.123835
+                        ],
+                        [
+                            59.139821,
+                            18.125366
+                        ],
+                        [
+                            59.147449,
+                            18.128981
+                        ],
+                        [
+                            59.151781,
+                            18.129273
+                        ],
+                        [
+                            59.155787,
+                            18.129743
+                        ],
+                        [
+                            59.159832,
+                            18.130844
+                        ],
+                        [
+                            59.161209,
+                            18.131491
+                        ],
+                        [
+                            59.168192,
+                            18.135156
+                        ],
+                        [
+                            59.168161,
+                            18.135027
+                        ],
+                        [
+                            59.168364,
+                            18.135152
+                        ],
+                        [
+                            59.169318,
+                            18.135713
+                        ],
+                        [
+                            59.171158,
+                            18.13678
+                        ],
+                        [
+                            59.171728,
+                            18.137114
+                        ],
+                        [
+                            59.17182,
+                            18.137165
+                        ],
+                        [
+                            59.172245,
+                            18.137327
+                        ],
+                        [
+                            59.172287,
+                            18.137342
+                        ],
+                        [
+                            59.172318,
+                            18.137348
+                        ],
+                        [
+                            59.172729,
+                            18.137395
+                        ],
+                        [
+                            59.173524,
+                            18.137459
+                        ],
+                        [
+                            59.173599,
+                            18.137463
+                        ],
+                        [
+                            59.173631,
+                            18.137462
+                        ],
+                        [
+                            59.174164,
+                            18.137419
+                        ],
+                        [
+                            59.174629,
+                            18.137357
+                        ],
+                        [
+                            59.174746,
+                            18.13733
+                        ],
+                        [
+                            59.177329,
+                            18.136644
+                        ],
+                        [
+                            59.180276,
+                            18.135598
+                        ],
+                        [
+                            59.181506,
+                            18.135218
+                        ],
+                        [
+                            59.181548,
+                            18.135206
+                        ],
+                        [
+                            59.181623,
+                            18.135193
+                        ],
+                        [
+                            59.182736,
+                            18.135026
+                        ],
+                        [
+                            59.182822,
+                            18.135016
+                        ],
+                        [
+                            59.18366,
+                            18.135035
+                        ],
+                        [
+                            59.183713,
+                            18.135038
+                        ],
+                        [
+                            59.183745,
+                            18.135044
+                        ],
+                        [
+                            59.184865,
+                            18.135406
+                        ],
+                        [
+                            59.186543,
+                            18.135858
+                        ],
+                        [
+                            59.188975,
+                            18.136587
+                        ],
+                        [
+                            59.189039,
+                            18.136608
+                        ],
+                        [
+                            59.18907,
+                            18.136622
+                        ],
+                        [
+                            59.189121,
+                            18.136652
+                        ],
+                        [
+                            59.18964,
+                            18.136983
+                        ],
+                        [
+                            59.1906,
+                            18.137651
+                        ],
+                        [
+                            59.190679,
+                            18.137717
+                        ],
+                        [
+                            59.191407,
+                            18.138378
+                        ],
+                        [
+                            59.192138,
+                            18.138999
+                        ],
+                        [
+                            59.192659,
+                            18.139383
+                        ],
+                        [
+                            59.192978,
+                            18.139581
+                        ],
+                        [
+                            59.193767,
+                            18.139982
+                        ],
+                        [
+                            59.193829,
+                            18.140009
+                        ],
+                        [
+                            59.194412,
+                            18.140162
+                        ],
+                        [
+                            59.194486,
+                            18.140179
+                        ],
+                        [
+                            59.195908,
+                            18.140384
+                        ],
+                        [
+                            59.195983,
+                            18.140398
+                        ],
+                        [
+                            59.196056,
+                            18.140424
+                        ],
+                        [
+                            59.196829,
+                            18.140736
+                        ],
+                        [
+                            59.197182,
+                            18.140887
+                        ],
+                        [
+                            59.197327,
+                            18.140963
+                        ],
+                        [
+                            59.19738,
+                            18.140978
+                        ],
+                        [
+                            59.197621,
+                            18.141038
+                        ],
+                        [
+                            59.197959,
+                            18.141171
+                        ],
+                        [
+                            59.198202,
+                            18.141296
+                        ],
+                        [
+                            59.198263,
+                            18.141331
+                        ],
+                        [
+                            59.198746,
+                            18.141604
+                        ],
+                        [
+                            59.198807,
+                            18.141645
+                        ],
+                        [
+                            59.198855,
+                            18.141689
+                        ],
+                        [
+                            59.199272,
+                            18.1421
+                        ],
+                        [
+                            59.199338,
+                            18.142167
+                        ],
+                        [
+                            59.199375,
+                            18.14221
+                        ],
+                        [
+                            59.199714,
+                            18.142629
+                        ],
+                        [
+                            59.199784,
+                            18.14272
+                        ],
+                        [
+                            59.200179,
+                            18.143267
+                        ],
+                        [
+                            59.200581,
+                            18.143836
+                        ],
+                        [
+                            59.200621,
+                            18.143904
+                        ],
+                        [
+                            59.200716,
+                            18.144074
+                        ],
+                        [
+                            59.200778,
+                            18.144191
+                        ],
+                        [
+                            59.200922,
+                            18.144502
+                        ],
+                        [
+                            59.200942,
+                            18.144551
+                        ],
+                        [
+                            59.200967,
+                            18.14462
+                        ],
+                        [
+                            59.201204,
+                            18.145315
+                        ],
+                        [
+                            59.201428,
+                            18.146061
+                        ],
+                        [
+                            59.20148,
+                            18.146243
+                        ],
+                        [
+                            59.201911,
+                            18.147812
+                        ],
+                        [
+                            59.202729,
+                            18.150571
+                        ],
+                        [
+                            59.203258,
+                            18.152579
+                        ],
+                        [
+                            59.203702,
+                            18.154218
+                        ],
+                        [
+                            59.203728,
+                            18.154308
+                        ],
+                        [
+                            59.203746,
+                            18.154359
+                        ],
+                        [
+                            59.203782,
+                            18.154436
+                        ],
+                        [
+                            59.204122,
+                            18.155117
+                        ],
+                        [
+                            59.20427,
+                            18.155422
+                        ],
+                        [
+                            59.204843,
+                            18.156477
+                        ],
+                        [
+                            59.204906,
+                            18.156587
+                        ],
+                        [
+                            59.204965,
+                            18.156674
+                        ],
+                        [
+                            59.205043,
+                            18.156783
+                        ],
+                        [
+                            59.205086,
+                            18.156836
+                        ],
+                        [
+                            59.205139,
+                            18.156893
+                        ],
+                        [
+                            59.205212,
+                            18.156967
+                        ],
+                        [
+                            59.205757,
+                            18.15748
+                        ],
+                        [
+                            59.206299,
+                            18.157927
+                        ],
+                        [
+                            59.206656,
+                            18.158195
+                        ],
+                        [
+                            59.206766,
+                            18.158273
+                        ],
+                        [
+                            59.207204,
+                            18.158561
+                        ],
+                        [
+                            59.207265,
+                            18.158591
+                        ],
+                        [
+                            59.207471,
+                            18.158674
+                        ],
+                        [
+                            59.207534,
+                            18.158696
+                        ],
+                        [
+                            59.20799,
+                            18.158788
+                        ],
+                        [
+                            59.208065,
+                            18.158799
+                        ],
+                        [
+                            59.208127,
+                            18.158795
+                        ],
+                        [
+                            59.208989,
+                            18.158694
+                        ],
+                        [
+                            59.212117,
+                            18.158182
+                        ],
+                        [
+                            59.213304,
+                            18.157969
+                        ],
+                        [
+                            59.213595,
+                            18.157892
+                        ],
+                        [
+                            59.213824,
+                            18.157825
+                        ],
+                        [
+                            59.213886,
+                            18.157801
+                        ],
+                        [
+                            59.214265,
+                            18.157599
+                        ],
+                        [
+                            59.214347,
+                            18.157547
+                        ],
+                        [
+                            59.214732,
+                            18.157284
+                        ],
+                        [
+                            59.215131,
+                            18.156973
+                        ],
+                        [
+                            59.215668,
+                            18.156529
+                        ],
+                        [
+                            59.216576,
+                            18.155797
+                        ],
+                        [
+                            59.217136,
+                            18.155343
+                        ],
+                        [
+                            59.217822,
+                            18.154764
+                        ],
+                        [
+                            59.21791,
+                            18.154688
+                        ],
+                        [
+                            59.218849,
+                            18.153852
+                        ],
+                        [
+                            59.219494,
+                            18.153262
+                        ],
+                        [
+                            59.220115,
+                            18.15274
+                        ],
+                        [
+                            59.22019,
+                            18.152665
+                        ],
+                        [
+                            59.220378,
+                            18.152468
+                        ],
+                        [
+                            59.220415,
+                            18.152427
+                        ],
+                        [
+                            59.220477,
+                            18.152346
+                        ],
+                        [
+                            59.220741,
+                            18.151992
+                        ],
+                        [
+                            59.220943,
+                            18.151696
+                        ],
+                        [
+                            59.221002,
+                            18.151607
+                        ],
+                        [
+                            59.22105,
+                            18.151527
+                        ],
+                        [
+                            59.221245,
+                            18.151183
+                        ],
+                        [
+                            59.221519,
+                            18.15065
+                        ],
+                        [
+                            59.221585,
+                            18.150517
+                        ],
+                        [
+                            59.221767,
+                            18.150115
+                        ],
+                        [
+                            59.222023,
+                            18.149489
+                        ],
+                        [
+                            59.22208,
+                            18.149339
+                        ],
+                        [
+                            59.222191,
+                            18.149029
+                        ],
+                        [
+                            59.222239,
+                            18.14889
+                        ],
+                        [
+                            59.222466,
+                            18.148123
+                        ],
+                        [
+                            59.222495,
+                            18.148012
+                        ],
+                        [
+                            59.222817,
+                            18.146658
+                        ],
+                        [
+                            59.223233,
+                            18.144792
+                        ],
+                        [
+                            59.223878,
+                            18.14191
+                        ],
+                        [
+                            59.223922,
+                            18.141742
+                        ],
+                        [
+                            59.224118,
+                            18.141027
+                        ],
+                        [
+                            59.224149,
+                            18.140919
+                        ],
+                        [
+                            59.224191,
+                            18.140798
+                        ],
+                        [
+                            59.224416,
+                            18.140173
+                        ],
+                        [
+                            59.224968,
+                            18.138746
+                        ],
+                        [
+                            59.224995,
+                            18.138681
+                        ],
+                        [
+                            59.225024,
+                            18.138618
+                        ],
+                        [
+                            59.225376,
+                            18.13786
+                        ],
+                        [
+                            59.225586,
+                            18.137338
+                        ],
+                        [
+                            59.225631,
+                            18.137221
+                        ],
+                        [
+                            59.225962,
+                            18.136205
+                        ],
+                        [
+                            59.22768,
+                            18.130791
+                        ],
+                        [
+                            59.228475,
+                            18.128418
+                        ],
+                        [
+                            59.228525,
+                            18.128283
+                        ],
+                        [
+                            59.228806,
+                            18.127553
+                        ],
+                        [
+                            59.228863,
+                            18.127428
+                        ],
+                        [
+                            59.229334,
+                            18.126429
+                        ],
+                        [
+                            59.229378,
+                            18.126338
+                        ],
+                        [
+                            59.229433,
+                            18.126238
+                        ],
+                        [
+                            59.229976,
+                            18.125283
+                        ],
+                        [
+                            59.230033,
+                            18.125187
+                        ],
+                        [
+                            59.230177,
+                            18.124973
+                        ],
+                        [
+                            59.230526,
+                            18.124469
+                        ],
+                        [
+                            59.231483,
+                            18.123042
+                        ],
+                        [
+                            59.231549,
+                            18.122939
+                        ],
+                        [
+                            59.231972,
+                            18.122269
+                        ],
+                        [
+                            59.232033,
+                            18.122184
+                        ],
+                        [
+                            59.232662,
+                            18.121354
+                        ],
+                        [
+                            59.232732,
+                            18.121259
+                        ],
+                        [
+                            59.233244,
+                            18.120503
+                        ],
+                        [
+                            59.234233,
+                            18.119065
+                        ],
+                        [
+                            59.2343,
+                            18.118962
+                        ],
+                        [
+                            59.234792,
+                            18.118195
+                        ],
+                        [
+                            59.234996,
+                            18.117864
+                        ],
+                        [
+                            59.23506,
+                            18.117755
+                        ],
+                        [
+                            59.235225,
+                            18.117414
+                        ],
+                        [
+                            59.235267,
+                            18.117323
+                        ],
+                        [
+                            59.235434,
+                            18.116937
+                        ],
+                        [
+                            59.235583,
+                            18.116579
+                        ],
+                        [
+                            59.23561,
+                            18.116513
+                        ],
+                        [
+                            59.235653,
+                            18.116394
+                        ],
+                        [
+                            59.23578,
+                            18.116035
+                        ],
+                        [
+                            59.235931,
+                            18.1156
+                        ],
+                        [
+                            59.236063,
+                            18.11514
+                        ],
+                        [
+                            59.236149,
+                            18.11481
+                        ],
+                        [
+                            59.23618,
+                            18.11468
+                        ],
+                        [
+                            59.236269,
+                            18.114218
+                        ],
+                        [
+                            59.236369,
+                            18.113743
+                        ],
+                        [
+                            59.236449,
+                            18.113276
+                        ],
+                        [
+                            59.236506,
+                            18.112915
+                        ],
+                        [
+                            59.236529,
+                            18.112755
+                        ],
+                        [
+                            59.236572,
+                            18.112381
+                        ],
+                        [
+                            59.236616,
+                            18.111972
+                        ],
+                        [
+                            59.236626,
+                            18.111848
+                        ],
+                        [
+                            59.236663,
+                            18.111292
+                        ],
+                        [
+                            59.236681,
+                            18.110834
+                        ],
+                        [
+                            59.236684,
+                            18.110688
+                        ],
+                        [
+                            59.236671,
+                            18.105246
+                        ],
+                        [
+                            59.236653,
+                            18.101967
+                        ],
+                        [
+                            59.236662,
+                            18.101966
+                        ],
+                        [
+                            59.236661,
+                            18.101753
+                        ],
+                        [
+                            59.236662,
+                            18.101649
+                        ],
+                        [
+                            59.236691,
+                            18.100539
+                        ],
+                        [
+                            59.236699,
+                            18.100396
+                        ],
+                        [
+                            59.236729,
+                            18.099949
+                        ],
+                        [
+                            59.236774,
+                            18.099451
+                        ],
+                        [
+                            59.23683,
+                            18.098964
+                        ],
+                        [
+                            59.236878,
+                            18.098612
+                        ],
+                        [
+                            59.236896,
+                            18.098495
+                        ],
+                        [
+                            59.237096,
+                            18.097441
+                        ],
+                        [
+                            59.237126,
+                            18.097308
+                        ],
+                        [
+                            59.237186,
+                            18.097064
+                        ],
+                        [
+                            59.237222,
+                            18.096935
+                        ],
+                        [
+                            59.237669,
+                            18.095385
+                        ],
+                        [
+                            59.238115,
+                            18.093971
+                        ],
+                        [
+                            59.240091,
+                            18.088047
+                        ],
+                        [
+                            59.241443,
+                            18.083775
+                        ],
+                        [
+                            59.24164,
+                            18.083193
+                        ],
+                        [
+                            59.2418,
+                            18.082712
+                        ],
+                        [
+                            59.241956,
+                            18.082226
+                        ],
+                        [
+                            59.241994,
+                            18.082102
+                        ],
+                        [
+                            59.24221,
+                            18.081296
+                        ],
+                        [
+                            59.242378,
+                            18.08065
+                        ],
+                        [
+                            59.24254,
+                            18.079998
+                        ],
+                        [
+                            59.242617,
+                            18.079676
+                        ],
+                        [
+                            59.243015,
+                            18.077983
+                        ],
+                        [
+                            59.243354,
+                            18.076365
+                        ],
+                        [
+                            59.243655,
+                            18.074741
+                        ],
+                        [
+                            59.243951,
+                            18.073394
+                        ],
+                        [
+                            59.243981,
+                            18.07326
+                        ],
+                        [
+                            59.244016,
+                            18.073131
+                        ],
+                        [
+                            59.244335,
+                            18.071992
+                        ],
+                        [
+                            59.244377,
+                            18.071846
+                        ],
+                        [
+                            59.244424,
+                            18.071707
+                        ],
+                        [
+                            59.24482,
+                            18.070563
+                        ],
+                        [
+                            59.244846,
+                            18.070495
+                        ],
+                        [
+                            59.244879,
+                            18.070414
+                        ],
+                        [
+                            59.245322,
+                            18.069364
+                        ],
+                        [
+                            59.245357,
+                            18.069286
+                        ],
+                        [
+                            59.245389,
+                            18.069231
+                        ],
+                        [
+                            59.250238,
+                            18.062343
+                        ],
+                        [
+                            59.250272,
+                            18.062291
+                        ],
+                        [
+                            59.250304,
+                            18.062237
+                        ],
+                        [
+                            59.250818,
+                            18.061334
+                        ],
+                        [
+                            59.250864,
+                            18.061247
+                        ],
+                        [
+                            59.250899,
+                            18.061167
+                        ],
+                        [
+                            59.251844,
+                            18.058912
+                        ],
+                        [
+                            59.2527,
+                            18.056863
+                        ],
+                        [
+                            59.252751,
+                            18.056728
+                        ],
+                        [
+                            59.253688,
+                            18.054174
+                        ],
+                        [
+                            59.253743,
+                            18.05402
+                        ],
+                        [
+                            59.254798,
+                            18.050632
+                        ],
+                        [
+                            59.255488,
+                            18.048178
+                        ],
+                        [
+                            59.255725,
+                            18.047377
+                        ],
+                        [
+                            59.256977,
+                            18.043249
+                        ],
+                        [
+                            59.257787,
+                            18.040539
+                        ],
+                        [
+                            59.25841,
+                            18.038502
+                        ],
+                        [
+                            59.258438,
+                            18.038413
+                        ],
+                        [
+                            59.258456,
+                            18.038361
+                        ],
+                        [
+                            59.259893,
+                            18.03462
+                        ],
+                        [
+                            59.260913,
+                            18.032225
+                        ],
+                        [
+                            59.261853,
+                            18.030097
+                        ],
+                        [
+                            59.262178,
+                            18.029346
+                        ],
+                        [
+                            59.262845,
+                            18.027784
+                        ],
+                        [
+                            59.262886,
+                            18.027687
+                        ],
+                        [
+                            59.262943,
+                            18.027562
+                        ],
+                        [
+                            59.263589,
+                            18.026162
+                        ],
+                        [
+                            59.263639,
+                            18.026054
+                        ],
+                        [
+                            59.264402,
+                            18.024638
+                        ],
+                        [
+                            59.264441,
+                            18.024567
+                        ],
+                        [
+                            59.264466,
+                            18.024527
+                        ],
+                        [
+                            59.26498,
+                            18.02377
+                        ],
+                        [
+                            59.265049,
+                            18.023671
+                        ],
+                        [
+                            59.26658,
+                            18.021659
+                        ],
+                        [
+                            59.267354,
+                            18.020615
+                        ],
+                        [
+                            59.267421,
+                            18.020513
+                        ],
+                        [
+                            59.268085,
+                            18.019463
+                        ],
+                        [
+                            59.268126,
+                            18.019396
+                        ],
+                        [
+                            59.268173,
+                            18.019311
+                        ],
+                        [
+                            59.268776,
+                            18.018135
+                        ],
+                        [
+                            59.269734,
+                            18.01616
+                        ],
+                        [
+                            59.270286,
+                            18.014989
+                        ],
+                        [
+                            59.270914,
+                            18.013583
+                        ],
+                        [
+                            59.270966,
+                            18.01345
+                        ],
+                        [
+                            59.271562,
+                            18.011835
+                        ],
+                        [
+                            59.272198,
+                            18.009939
+                        ],
+                        [
+                            59.272386,
+                            18.009365
+                        ],
+                        [
+                            59.272436,
+                            18.009232
+                        ],
+                        [
+                            59.272552,
+                            18.008937
+                        ],
+                        [
+                            59.272584,
+                            18.008856
+                        ],
+                        [
+                            59.272612,
+                            18.008794
+                        ],
+                        [
+                            59.272812,
+                            18.008369
+                        ],
+                        [
+                            59.272991,
+                            18.008047
+                        ],
+                        [
+                            59.273054,
+                            18.007937
+                        ],
+                        [
+                            59.273254,
+                            18.007634
+                        ],
+                        [
+                            59.273322,
+                            18.007536
+                        ],
+                        [
+                            59.273535,
+                            18.007269
+                        ],
+                        [
+                            59.273589,
+                            18.007204
+                        ],
+                        [
+                            59.273635,
+                            18.007154
+                        ],
+                        [
+                            59.27387,
+                            18.006917
+                        ],
+                        [
+                            59.273947,
+                            18.006851
+                        ],
+                        [
+                            59.274182,
+                            18.006663
+                        ],
+                        [
+                            59.274252,
+                            18.006618
+                        ],
+                        [
+                            59.274494,
+                            18.00647
+                        ],
+                        [
+                            59.274731,
+                            18.006365
+                        ],
+                        [
+                            59.274813,
+                            18.006331
+                        ],
+                        [
+                            59.274897,
+                            18.006307
+                        ],
+                        [
+                            59.275138,
+                            18.006247
+                        ],
+                        [
+                            59.275401,
+                            18.006222
+                        ],
+                        [
+                            59.275475,
+                            18.006219
+                        ],
+                        [
+                            59.275718,
+                            18.006238
+                        ],
+                        [
+                            59.275792,
+                            18.006246
+                        ],
+                        [
+                            59.275845,
+                            18.006258
+                        ],
+                        [
+                            59.276143,
+                            18.006336
+                        ],
+                        [
+                            59.276698,
+                            18.007156
+                        ],
+                        [
+                            59.278232,
+                            18.009499
+                        ],
+                        [
+                            59.278263,
+                            18.009556
+                        ],
+                        [
+                            59.27829,
+                            18.009621
+                        ],
+                        [
+                            59.278594,
+                            18.010423
+                        ],
+                        [
+                            59.278409,
+                            18.009961
+                        ],
+                        [
+                            59.27895,
+                            18.011388
+                        ],
+                        [
+                            59.279377,
+                            18.012576
+                        ],
+                        [
+                            59.279854,
+                            18.01369
+                        ],
+                        [
+                            59.280378,
+                            18.01472
+                        ],
+                        [
+                            59.280945,
+                            18.01566
+                        ],
+                        [
+                            59.28155,
+                            18.016503
+                        ],
+                        [
+                            59.28219,
+                            18.017243
+                        ],
+                        [
+                            59.282859,
+                            18.017873
+                        ],
+                        [
+                            59.283745,
+                            18.018504
+                        ],
+                        [
+                            59.284419,
+                            18.018849
+                        ],
+                        [
+                            59.285105,
+                            18.019089
+                        ],
+                        [
+                            59.287026,
+                            18.019352
+                        ],
+                        [
+                            59.288691,
+                            18.019625
+                        ],
+                        [
+                            59.291889,
+                            18.019936
+                        ],
+                        [
+                            59.292838,
+                            18.020199
+                        ],
+                        [
+                            59.293772,
+                            18.020609
+                        ],
+                        [
+                            59.294686,
+                            18.021165
+                        ],
+                        [
+                            59.295575,
+                            18.021863
+                        ],
+                        [
+                            59.296432,
+                            18.022699
+                        ],
+                        [
+                            59.297252,
+                            18.023666
+                        ],
+                        [
+                            59.297689,
+                            18.024322
+                        ],
+                        [
+                            59.298268,
+                            18.025287
+                        ],
+                        [
+                            59.298511,
+                            18.025716
+                        ],
+                        [
+                            59.298716,
+                            18.026163
+                        ],
+                        [
+                            59.299143,
+                            18.027116
+                        ],
+                        [
+                            59.299169,
+                            18.027175
+                        ],
+                        [
+                            59.300278,
+                            18.029656
+                        ],
+                        [
+                            59.3021,
+                            18.033827
+                        ],
+                        [
+                            59.302135,
+                            18.033905
+                        ],
+                        [
+                            59.302159,
+                            18.033946
+                        ],
+                        [
+                            59.302185,
+                            18.033982
+                        ],
+                        [
+                            59.302222,
+                            18.034027
+                        ],
+                        [
+                            59.30568,
+                            18.038185
+                        ],
+                        [
+                            59.306359,
+                            18.03902
+                        ],
+                        [
+                            59.307356,
+                            18.040221
+                        ],
+                        [
+                            59.308862,
+                            18.042028
+                        ],
+                        [
+                            59.308916,
+                            18.042096
+                        ],
+                        [
+                            59.309381,
+                            18.042694
+                        ],
+                        [
+                            59.309559,
+                            18.042944
+                        ],
+                        [
+                            59.309736,
+                            18.043215
+                        ],
+                        [
+                            59.309965,
+                            18.04361
+                        ],
+                        [
+                            59.310034,
+                            18.043736
+                        ],
+                        [
+                            59.310062,
+                            18.043797
+                        ],
+                        [
+                            59.310262,
+                            18.044273
+                        ],
+                        [
+                            59.310321,
+                            18.04442
+                        ],
+                        [
+                            59.31041,
+                            18.044656
+                        ],
+                        [
+                            59.310434,
+                            18.044725
+                        ],
+                        [
+                            59.310514,
+                            18.044988
+                        ],
+                        [
+                            59.310569,
+                            18.045182
+                        ],
+                        [
+                            59.310603,
+                            18.045308
+                        ],
+                        [
+                            59.310713,
+                            18.045751
+                        ],
+                        [
+                            59.311163,
+                            18.047617
+                        ],
+                        [
+                            59.311196,
+                            18.047769
+                        ],
+                        [
+                            59.311278,
+                            18.048171
+                        ],
+                        [
+                            59.311301,
+                            18.04831
+                        ],
+                        [
+                            59.311418,
+                            18.049048
+                        ],
+                        [
+                            59.312176,
+                            18.05409
+                        ],
+                        [
+                            59.313376,
+                            18.061392
+                        ],
+                        [
+                            59.313468,
+                            18.061893
+                        ],
+                        [
+                            59.313479,
+                            18.06196
+                        ],
+                        [
+                            59.313639,
+                            18.062794
+                        ],
+                        [
+                            59.313762,
+                            18.063423
+                        ],
+                        [
+                            59.313908,
+                            18.064126
+                        ],
+                        [
+                            59.314042,
+                            18.064711
+                        ],
+                        [
+                            59.314169,
+                            18.065216
+                        ],
+                        [
+                            59.314277,
+                            18.065618
+                        ],
+                        [
+                            59.3144,
+                            18.065999
+                        ],
+                        [
+                            59.314564,
+                            18.066424
+                        ],
+                        [
+                            59.314804,
+                            18.066943
+                        ],
+                        [
+                            59.314904,
+                            18.067141
+                        ],
+                        [
+                            59.315076,
+                            18.067412
+                        ],
+                        [
+                            59.3153,
+                            18.067727
+                        ],
+                        [
+                            59.315462,
+                            18.067928
+                        ],
+                        [
+                            59.315477,
+                            18.067925
+                        ],
+                        [
+                            59.315509,
+                            18.067988
+                        ],
+                        [
+                            59.315558,
+                            18.068049
+                        ],
+                        [
+                            59.315835,
+                            18.068291
+                        ],
+                        [
+                            59.316235,
+                            18.068548
+                        ],
+                        [
+                            59.316452,
+                            18.068666
+                        ],
+                        [
+                            59.316668,
+                            18.068768
+                        ],
+                        [
+                            59.31687,
+                            18.068827
+                        ],
+                        [
+                            59.31708,
+                            18.068857
+                        ],
+                        [
+                            59.317259,
+                            18.068872
+                        ],
+                        [
+                            59.317491,
+                            18.068851
+                        ],
+                        [
+                            59.317719,
+                            18.068793
+                        ],
+                        [
+                            59.317977,
+                            18.068698
+                        ],
+                        [
+                            59.318209,
+                            18.068567
+                        ],
+                        [
+                            59.318407,
+                            18.068421
+                        ],
+                        [
+                            59.318583,
+                            18.068282
+                        ],
+                        [
+                            59.318827,
+                            18.068019
+                        ],
+                        [
+                            59.31901,
+                            18.067808
+                        ],
+                        [
+                            59.319227,
+                            18.06753
+                        ],
+                        [
+                            59.319444,
+                            18.06726
+                        ],
+                        [
+                            59.319672,
+                            18.06696
+                        ],
+                        [
+                            59.319897,
+                            18.066676
+                        ],
+                        [
+                            59.320218,
+                            18.066325
+                        ],
+                        [
+                            59.320507,
+                            18.066033
+                        ],
+                        [
+                            59.320918,
+                            18.065704
+                        ],
+                        [
+                            59.321274,
+                            18.065456
+                        ],
+                        [
+                            59.32164,
+                            18.06523
+                        ],
+                        [
+                            59.322119,
+                            18.064916
+                        ],
+                        [
+                            59.323129,
+                            18.064282
+                        ],
+                        [
+                            59.324887,
+                            18.063166
+                        ],
+                        [
+                            59.325392,
+                            18.062852
+                        ],
+                        [
+                            59.325912,
+                            18.062516
+                        ],
+                        [
+                            59.326731,
+                            18.061859
+                        ],
+                        [
+                            59.327064,
+                            18.061604
+                        ],
+                        [
+                            59.327554,
+                            18.061195
+                        ],
+                        [
+                            59.327992,
+                            18.060815
+                        ],
+                        [
+                            59.328437,
+                            18.06045
+                        ],
+                        [
+                            59.328979,
+                            18.060049
+                        ],
+                        [
+                            59.329283,
+                            18.059853
+                        ],
+                        [
+                            59.329522,
+                            18.059722
+                        ],
+                        [
+                            59.329922,
+                            18.059576
+                        ],
+                        [
+                            59.330281,
+                            18.059452
+                        ],
+                        [
+                            59.330734,
+                            18.059336
+                        ],
+                        [
+                            59.331145,
+                            18.059237
+                        ],
+                        [
+                            59.331396,
+                            18.059176
+                        ],
+                        [
+                            59.331818,
+                            18.059082
+                        ],
+                        [
+                            59.33231,
+                            18.058966
+                        ],
+                        [
+                            59.332658,
+                            18.058856
+                        ],
+                        [
+                            59.333159,
+                            18.05874
+                        ],
+                        [
+                            59.333809,
+                            18.058566
+                        ],
+                        [
+                            59.334337,
+                            18.058435
+                        ],
+                        [
+                            59.334819,
+                            18.058304
+                        ],
+                        [
+                            59.335249,
+                            18.058195
+                        ],
+                        [
+                            59.335542,
+                            18.058115
+                        ],
+                        [
+                            59.335987,
+                            18.057969
+                        ],
+                        [
+                            59.336286,
+                            18.057882
+                        ],
+                        [
+                            59.33678,
+                            18.057722
+                        ],
+                        [
+                            59.337143,
+                            18.057598
+                        ],
+                        [
+                            59.337573,
+                            18.057408
+                        ],
+                        [
+                            59.337838,
+                            18.057255
+                        ],
+                        [
+                            59.33825,
+                            18.05697
+                        ],
+                        [
+                            59.3385,
+                            18.056773
+                        ],
+                        [
+                            59.338774,
+                            18.056539
+                        ],
+                        [
+                            59.339114,
+                            18.056211
+                        ],
+                        [
+                            59.339368,
+                            18.055925
+                        ],
+                        [
+                            59.339548,
+                            18.055706
+                        ],
+                        [
+                            59.339806,
+                            18.055385
+                        ],
+                        [
+                            59.340311,
+                            18.054617
+                        ],
+                        [
+                            59.340536,
+                            18.054207
+                        ],
+                        [
+                            59.340779,
+                            18.053754
+                        ],
+                        [
+                            59.341,
+                            18.053278
+                        ],
+                        [
+                            59.341183,
+                            18.052854
+                        ],
+                        [
+                            59.341374,
+                            18.052386
+                        ],
+                        [
+                            59.341576,
+                            18.051815
+                        ],
+                        [
+                            59.341715,
+                            18.051405
+                        ],
+                        [
+                            59.341838,
+                            18.050981
+                        ],
+                        [
+                            59.341958,
+                            18.050578
+                        ],
+                        [
+                            59.342103,
+                            18.050047
+                        ],
+                        [
+                            59.342272,
+                            18.049395
+                        ],
+                        [
+                            59.342429,
+                            18.048773
+                        ],
+                        [
+                            59.342575,
+                            18.048225
+                        ],
+                        [
+                            59.342702,
+                            18.047734
+                        ],
+                        [
+                            59.342919,
+                            18.046973
+                        ],
+                        [
+                            59.343155,
+                            18.046175
+                        ],
+                        [
+                            59.343274,
+                            18.045762
+                        ]
+                    ],
+                    "realtimeStatus": [
+                        "MONITORED"
+                    ],
+                    "isRealtimeControlled": true
+                }
+            ],
+            "daysOfService": {
+                "rvb": "000000000000000000000000001000000000000000000000"
+            }
+        }
+    ]
+}

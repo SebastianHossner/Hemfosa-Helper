@@ -1,0 +1,86 @@
+.dm-mono-light {
+  font-family: "DM Mono", monospace;
+  font-weight: 300;
+  font-style: normal;
+}
+
+body {
+    background-color: #333333;
+}
+
+
+table, tr, th, td {
+    margin: auto;
+    
+    border: 2px solid  #ac86cd;
+    border-collapse: collapse;
+    padding: 5px;
+    color: #f5f5f5;
+    
+    font-family: "DM Mono", monospace;
+    font-weight: 200;
+    font-style: normal;
+}
+
+ul {
+    margin: 0px;
+    padding: 15px;
+
+    list-style-type: none;
+}
+
+h1 {
+    margin: 0px;
+    margin-bottom: 10px;
+    
+    font-size: 20px;
+    color: #A5A5A5;
+    letter-spacing: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+    font-style: normal;
+    
+    
+    
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    padding: 3px;
+    max-width: 100%;
+    border: 2px solid #808080;
+    border-radius: 7px;
+}
+
+.container div {
+    padding: 10px;
+    text-align: center;
+}
+
+#SLBoxId {
+    border-top: 2px solid #808080;
+
+}
+
+.headerBox {
+    grid-column: 1 / span 4;
+}
+
+.SLBox {
+    grid-row: 2 / span 3;
+    grid-column: 1 / span 4;
+}
+
+.geMigMat {
+    grid-row: 2 / span 3;
+    grid-column: 3 / span 2;
+}
+
+.weatherBox {
+    grid-row: 5 / span 1;
+    grid-column: 1 / span 4;
+
+}
